@@ -45,7 +45,7 @@ jobs:
           # メジャー指定 (12) だと実行時に最新 12.x を取得してしまうため正確に固定する
           version: 12.16.1
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 26
 
@@ -101,7 +101,7 @@ jobs:
     steps:
       # このジョブでは checkout も依存インストールも行わず、
       # サードパーティのコードが OIDC トークンと同居しないようにする
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # Trusted Publishing には npm >= 11.5.1 が必要(Node 26 の同梱 npm で満たされる想定)。
           # registry-url は指定しない: 指定すると NODE_AUTH_TOKEN のプレースホルダが
